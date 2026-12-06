@@ -274,21 +274,14 @@ section {
     border: 0;
 }
 
-.tableau-placeholder {
-    border: 2px dashed #e07a28;
+.tableau-wrap {
     background: #1e3a28;
-    min-height: 10rem;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    text-align: center;
-    padding: 1.5rem;
-    color: #c9c0b0;
+    min-height: 28rem;
+    overflow: hidden;
 }
 
-.tableau-placeholder p {
-    margin: 0;
-    font-style: italic;
+.tableau-wrap .tableauPlaceholder {
+    width: 100%;
 }
 
 .back-top {
